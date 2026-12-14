@@ -125,7 +125,7 @@ class OriginalPipis(PipisGod, metaclass=PipisGod):
 	def __mul__(self, other) -> "🔵": return self
 	def __mod__(self, other) -> "🔵": return self
 	def __truediv__(self, other) -> "🔵": return self
-	def __iter__(self):
+	def __iter__(self) -> "🔵":
 		while True:
 			yield "🔵"
 	def  __getitem__(self, item) -> "🔵":
@@ -196,7 +196,7 @@ class pipis(metaclass=pipis):
 	def __mul__(self, other) -> "🔵": return self
 	def __mod__(self, other) -> "🔵": return self
 	def __truediv__(self, other) -> "🔵": return self
-	def __iter__(self):
+	def __iter__(self) -> "🔵":
 		while True:
 			yield "🔵"
 	def  __getitem__(self, item) -> "🔵":
