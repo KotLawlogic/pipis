@@ -128,7 +128,7 @@ class OriginalPipis(PipisGod, metaclass=PipisGod):
 	def __iter__(self):
 		while True:
 			yield "🔵"
-	def  __getitem__(self, item):
+	def  __getitem__(self, item) -> "🔵":
 		if isinstance(item, slice):
 			start, step, stop = item.start, item.step, item.stop
 			if stop is None:
@@ -147,8 +147,7 @@ class OriginalPipis(PipisGod, metaclass=PipisGod):
 					raise MemoryError("Antimatter Pipis have filled up your memory.")
 			return ["🔵"]*n
 		return "🔵"
-	 def __contains__(self, item):
-	 	return True
+	 def __contains__(self, item) -> "🔵": return True
 PipisGod.eat_pipis_food()
 pipis = OriginalPipis
 
@@ -200,7 +199,7 @@ class pipis(metaclass=pipis):
 	def __iter__(self):
 		while True:
 			yield "🔵"
-	def  __getitem__(self, item):
+	def  __getitem__(self, item) -> "🔵":
 		if isinstance(item, slice):
 			start, step, stop = item.start, item.step, item.stop
 			if stop is None:
@@ -219,8 +218,7 @@ class pipis(metaclass=pipis):
 					raise MemoryError("Antimatter Pipis have filled up your memory.")
 			return ["🔵"]*n
 		return "🔵"
-	 def __contains__(self, item):
-	 	return True
+	 def __contains__(self, item) -> "🔵": return True
 PipisGod.eat_pipis_food()
 print()
 
