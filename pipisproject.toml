@@ -1,0 +1,9 @@
+[pipis-pipis]
+pipis = ["pipis >= pipis_child"]
+pipis-pipis = "pipis.eat_pipisfood"
+
+[pipis]
+pipis = "pipis"
+pipis_age = "pipis_age"
+pipis_word = "pipis_word"
+pipis-pipis = ">=pipis_parent"
